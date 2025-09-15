@@ -1,0 +1,94 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar {
+  background-color: transparent !important;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white !important;
+  font-weight: 500;
+}
+
+.linea {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.active-brand {
+  color: gray;
+  font-weight: bold;
+}
+
+.box-brand {
+  color: white;
+  font-weight: normal;
+}
+
+
+.header {
+  background-image: url('../assets/img1.jpg'); 
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.header h1 span,
+.header p span {
+  display: block;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.header p {
+  color: #d1d1d1;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-custom {
+  background-color: #e74c3c;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 40px;
+  transition: background-color 0.3s ease;
+}
+
+.features {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.features h5 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.features p {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+}
+
+.img {
+  width: 50px;
+  height: 50px;
+  filter: invert(21%) sepia(92%) saturate(6043%) hue-rotate(357deg) brightness(90%) contrast(110%);
+}
